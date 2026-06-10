@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="underwire-authentication/underwire-authentication.csproj" />
+  <Project Path="underwire-telemetry/underwire-telemetry.csproj" />
+  <Project Path="underwire-core/underwire-core.csproj" />
+  <Project Path="underwire-initializable/underwire-initializable.csproj" />
+  <Project Path="underwire-server-aspnetcore/underwire-server-aspnetcore.csproj" />
+  <Project Path="underwire-server/underwire-server.csproj" />
+</Solution>
